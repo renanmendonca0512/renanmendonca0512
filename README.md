@@ -14,6 +14,11 @@ leads chegando ao CRM sem trabalho manual, metas que se atualizam sozinhas e nú
 
 Os códigos são privados. As vitrines mostram telas reais com dados fictícios.
 
+### Portfólio com código aberto
+
+**[Dez projetos para operações de consórcio](https://renanmendonca0512.github.io/portfolio/)**, em JavaScript e SQL: análise de carteira, importação de dados, treinamento e rotina comercial.
+Seis abrem direto no navegador, e todos usam dados fictícios. [Ver o código](https://github.com/renanmendonca0512/portfolio).
+
 ### Também construí
 
 - **Triagem de candidatos com IA:** lê currículos, anonimiza os dados pessoais, avalia contra uma régua por vaga e entrega um ranking com justificativas. A decisão final é sempre humana (LGPD).
