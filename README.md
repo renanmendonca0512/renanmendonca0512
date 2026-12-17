@@ -1,7 +1,7 @@
 ## Olá, eu sou o Renan Ferreira Mendonça 👋
 
-Venho de **vendas** e construo as ferramentas de **automação comercial** que equipes de vendas precisam:
-leads chegando ao CRM sem trabalho manual, metas que se atualizam sozinhas e números confiáveis para agir rápido.
+Venho de **vendas** e hoje trabalho com **dados e processos**: transformo os números do dia a dia, como metas, funil e cancelamentos,
+em análises e ferramentas que ajudam a decidir rápido. Uso SQL, JavaScript e IA, e reuni os projetos no [portfólio](https://renanmendonca0512.github.io/portfolio).
 
 🟢 **Aberto a oportunidades:** projetos de dados e BI, processos e automação, e tecnologia aplicada a finanças e vendas.
 
