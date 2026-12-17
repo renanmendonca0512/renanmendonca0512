@@ -3,7 +3,7 @@
 Venho de **vendas** e construo as ferramentas de **automação comercial** que equipes de vendas precisam:
 leads chegando ao CRM sem trabalho manual, metas que se atualizam sozinhas e números confiáveis para agir rápido.
 
-🟢 **Aberto a oportunidades:** vagas e projetos de automação comercial, integrações com CRM, webhooks e n8n/Make, e IA aplicada a vendas.
+🟢 **Aberto a oportunidades:** projetos de dados e BI, processos e automação, e tecnologia aplicada a finanças e vendas.
 
 ### Projetos em destaque
 
