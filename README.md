@@ -17,7 +17,7 @@ Os códigos são privados. As vitrines mostram telas reais com dados fictícios.
 ### Portfólio com código aberto
 
 **[Nove projetos para operações de consórcio](https://renanmendonca0512.github.io/portfolio/)**, em JavaScript e SQL: análise de carteira, importação de dados, treinamento e rotina comercial.
-Seis abrem direto no navegador, e todos usam dados fictícios. [Ver o código](https://github.com/renanmendonca0512/portfolio).
+Todos abrem pelo link e usam dados fictícios. [Ver o código](https://github.com/renanmendonca0512/portfolio).
 
 ### Também construí
 
