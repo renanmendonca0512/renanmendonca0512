@@ -1,4 +1,4 @@
-## Olá, eu sou o Renan 👋
+## Olá, eu sou o Renan Ferreira Mendonça 👋
 
 Venho de **vendas** e construo as ferramentas de **automação comercial** que equipes de vendas precisam:
 leads chegando ao CRM sem trabalho manual, metas que se atualizam sozinhas e números confiáveis para agir rápido.
@@ -17,7 +17,7 @@ Os códigos são privados. As vitrines mostram telas reais com dados fictícios.
 ### Portfólio com código aberto
 
 **[Nove projetos para operações de consórcio](https://renanmendonca0512.github.io/portfolio/)**, em JavaScript e SQL: análise de carteira, importação de dados, treinamento e rotina comercial.
-Todos abrem pelo link e usam dados fictícios. [Ver o código](https://github.com/renanmendonca0512/portfolio).
+Todos abrem pelo link e usam dados fictícios. Os testes rodam no GitHub a cada mudança, e cada projeto explica as próprias regras de segurança e de proteção de dados. [Ver o código](https://github.com/renanmendonca0512/portfolio).
 
 ### Também construí
 
@@ -31,10 +31,12 @@ Todos abrem pelo link e usam dados fictícios. [Ver o código](https://github.co
 
 ### Como trabalho
 
+- Programo com IA (Claude Code), conduzindo o trabalho: parto do problema da equipe comercial, defino os requisitos, peço revisões críticas e só publico o que passa nos testes.
 - Segurança desde o início: segredos fora do código e dados pessoais cifrados.
+- Proteção de dados pensada na LGPD: cada pessoa vê só o necessário, e o cliente pode pedir para apagar os dados dele.
 - Testes automatizados no que importa.
 - Interface simples para quem não é técnico, porque quem usa é o time de vendas.
 
 ---
 
-🇺🇸 *Sales background turned builder: sales automation, CRM integrations and AI for sales teams. Open to roles and freelance projects. See the [Ascenda](https://github.com/renanmendonca0512/ascenda-showcase) and [Envio de Leads](https://github.com/renanmendonca0512/envio-leads-showcase) showcases.*
+🇺🇸 *Sales background turned builder: sales automation, CRM integrations and AI for sales teams. I build with AI (Claude Code), owning the requirements, reviews and tests. Open to roles and freelance projects. See the [open-source portfolio](https://renanmendonca0512.github.io/portfolio/) and the [Ascenda](https://github.com/renanmendonca0512/ascenda-showcase) and [Envio de Leads](https://github.com/renanmendonca0512/envio-leads-showcase) showcases.*
